@@ -24,4 +24,4 @@ In this section is logged the time spent on the project. This does not only incl
 * /12/21 [ hours] 
 * /1/22 [ hours] 
 * 2/1/22 [3 hours] Finally solved the problem in which the gesture would invoke a method successfully, but wouldn't be able to log the correct ray casted by the camera. Now the user can gaze at an item, make a gesture and a different effect will happen depending whether the user was looking at an item or not.
-* 3/1/22 [3 hours] Implemented Resonance Audio to the project. Now a spatialized sound coming from one of the items plays on loop. The user can tell the direction of the items from this sound. Added an AudioManager and a Sound class scripts in order to easily play sounds from scripts. Now when a user presses a menu item, a sound plays.
+* 3/1/22 [5 hours] Implemented Resonance Audio to the project. Now a spatialized sound coming from one of the items plays on loop. The user can tell the direction of the items from this sound. Added an AudioManager and a Sound class scripts in order to easily play sounds from scripts. Now when a user presses a menu item, a sound plays.
