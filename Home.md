@@ -55,6 +55,6 @@ the project will give you experience of audio interface design, augmented realit
 ### For Conversational User Interface (CI):
 * get rasa X to work. If that fails ask Steve for funding for Google's assistant or Alexa. 
 
-## For Gesture-based UI (GBI):
+### For Gesture-based UI (GBI):
 * make a novel gesture and test reliability.
 
