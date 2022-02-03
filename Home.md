@@ -38,7 +38,7 @@ the project will give you experience of audio interface design, augmented realit
 ---
 ---
 
-## TODOs:
+# TODOs:
 ### Lit Review:
 * read the papers given by Steve.
 
