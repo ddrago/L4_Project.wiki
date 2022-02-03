@@ -52,6 +52,16 @@ the project will give you experience of audio interface design, augmented realit
     * If that works try setting up an app/html page on the phone that uses the phone's directional data to recalibrate the frames
     * If that ^ does not work try gesture-activated recalibration of the frames  
 
+### For Unity-based Head-tracking UI (HTI):
+* [DONE] keep track of user gaze. 
+* [DONE] make menu items that interact with user gaze.
+* [DONE] Develop gesture listener.
+* [DONE] Link gesture listener to user gaze.
+* [Done] Allow gesture to have different effects depending on the menu item gazed upon.
+* [Done] Import Resonance.
+* [Done] Link appropriate sound to item selection (button press).
+* Link appropriate sound to item hovering. 
+
 ### For Conversational User Interface (CI):
 * get rasa X to work. If that fails ask Steve for funding for Google's assistant or Alexa. 
 
