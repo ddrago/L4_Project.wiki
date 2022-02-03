@@ -57,9 +57,9 @@ the project will give you experience of audio interface design, augmented realit
 * [DONE] make menu items that interact with user gaze.
 * [DONE] Develop gesture listener.
 * [DONE] Link gesture listener to user gaze.
-* [Done] Allow gesture to have different effects depending on the menu item gazed upon.
-* [Done] Import Resonance.
-* [Done] Link appropriate sound to item selection (button press).
+* [DONE] Allow gesture to have different effects depending on the menu item gazed upon.
+* [DONE] Import Resonance.
+* [DONE] Link appropriate sound to item selection (button press).
 * Link appropriate sound to item hovering. 
 
 ### For Conversational User Interface (CI):
