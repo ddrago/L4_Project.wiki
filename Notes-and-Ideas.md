@@ -58,6 +58,9 @@ Synthesys of the problems I have with using Unity for the Bose_frames_sdk. The m
 
 **During Mark's meeting**: Should keep in mind that there is a significant latency of around 200ms due to the bluetooth that other VR devices would not have. As such it can be optimal to just use the USB connector 
 
+### 04/02/22
+Product itself almost completed
+
 # Ideas
 * What if, in order to give user some sort of feedback while selecting a menu item, a set of notes are played, each signifying one of the buttons, so that the user understands the position of the (head-tracking) cursor. This might mean that it could be best to position the menu items in a line rather that in a four-way partitioned layout. Since the notes (maybe from higher to lower) might more instinctively link to the respective menu item. 
 
