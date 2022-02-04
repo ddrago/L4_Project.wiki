@@ -60,7 +60,7 @@ the project will give you experience of audio interface design, augmented realit
 * [DONE] Allow gesture to have different effects depending on the menu item gazed upon.
 * [DONE] Import Resonance.
 * [DONE] Link appropriate sound to item selection (button press).
-* Link appropriate sound to item hovering. 
+* [DONE] Link appropriate sound to item hovering. 
 
 ### For Conversational User Interface (CI):
 * get rasa X to work. If that fails ask Steve for funding for Google's assistant or Alexa. 
