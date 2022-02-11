@@ -66,7 +66,7 @@ Product itself almost completed. Spoken with Steve about the possible question(s
 ### 11/02/22
 I can't really find any paper on the actual optimal layout of a head-tracking-based (let alone audio-only) UI. Which I guess that is a literature gap! But considering that I am barely finding anything even considering the layout of such a UI, I feel like my research would be ex-novo.
 
-* About the amount of information to put in the 40-page dissertation: can do many experimental rounds. Also so many potential IV
+* About the amount of information to put in the 40-page dissertation: can do many experimental rounds. For example one in which we test the optimal menu layout in a hierarchical tree, another where we instead test optimal button-size/feedback etc. Also there are so many potential IV that can exponentially increase the size of the experiment: standing/moving, outside/inside, 3 possible menu types, 2/3/4/more menu items, speech-audio-feedback/non-speech-feedback, etc!
 * About the lack of recent literature: That is definitely something to mention in the literature review/background! Also might be good to try to explain this lack of literature. 
 * **Start doing:** 
     * Put some logging software in the prototype! For example, when an experiment starts, log in a text file the total time of task completion, the timestamps of button presses, etc. Investigate on the portability of this experiment. 
@@ -84,4 +84,6 @@ I can't really find any paper on the actual optimal layout of a head-tracking-ba
 
 * Possible research definition: Comparing HTI and GBI in terms of input and menu types (items in a row, in a column, around the user, etc) to discern the best option.
 
-* Another possible research question would investigate the use of ambient-blending feedback sounds (such as birdsongs, which increases the factor of augmented reality) compared to the more synthetic and common feedback sounds (beeps and whatnot). This would continue and build upon the experiments in Mark's paper "Acoustic Transparency and the Changing Soundscape of Auditory Mixed Reality". 
+* [11/02/22] Another possible research question would investigate the use of ambient-blending feedback sounds (such as birdsongs, which increases the factor of augmented reality) compared to the more synthetic and common feedback sounds (beeps and whatnot). This would continue and build upon the experiments in Mark's paper "Acoustic Transparency and the Changing Soundscape of Auditory Mixed Reality". 
+
+* [11/02/22] A possible audio feedback would rely on types of audios that are indicative of the content (see earcon research by brewster and a ton of other papers). E.g. hovering a "next track" button would play a 'low-to-high' tune. 
