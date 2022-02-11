@@ -59,7 +59,10 @@ Synthesys of the problems I have with using Unity for the Bose_frames_sdk. The m
 **During Mark's meeting**: Should keep in mind that there is a significant latency of around 200ms due to the bluetooth that other VR devices would not have. As such it can be optimal to just use the USB connector 
 
 ### 04/02/22
-Product itself almost completed
+Product itself almost completed. Spoken with Steve about the possible question(s) to tackle with the experiment. Depending on the nature of the experiment the product will be different too. In particular, the various options are about the layout of the menu. Depending on what the menu might be for, I might have to create:
+* a product that simulates a hierarchical menu, where users would have to go through multiple "levels" to get to a particular item. In this case, a possible question would be about how can the users remember the function of each menu item? I.e. whether an audio TTS feedback might be viable, alongside the question of "what is the best layout?", "what is the best button size?". 
+* a product that simulates a music player, i.e. with just 5 or so buttons for play/pause, back, next. The questions here would actually be the same: i.e. "best state feedback?", "best layout?", "best item size?", "is it viable?". I do perceive a certain problem in terms of what task I would make the users do during the experiment. 
+
 
 # Ideas
 * What if, in order to give user some sort of feedback while selecting a menu item, a set of notes are played, each signifying one of the buttons, so that the user understands the position of the (head-tracking) cursor. This might mean that it could be best to position the menu items in a line rather that in a four-way partitioned layout. Since the notes (maybe from higher to lower) might more instinctively link to the respective menu item. 
