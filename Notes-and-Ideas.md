@@ -73,3 +73,5 @@ Product itself almost completed. Spoken with Steve about the possible question(s
     * control which item we are selecting via gestures (e.g. scrolling through the list of items shaking your head or looking to the side, or selecting item number three using 3 taps on the side of the device, etc)
 
 * Possible research definition: Comparing HTI and GBI in terms of input and menu types (items in a row, in a column, around the user, etc) to discern the best option.
+
+* Another possible research question would investigate the use of ambient-blending feedback sounds (such as birdsongs, which increases the factor of augmented reality) compared to the more synthetic and common feedback sounds (beeps and whatnot). This would continue and build upon the experiments in Mark's paper "Acoustic Transparency and the Changing Soundscape of Auditory Mixed Reality". 
