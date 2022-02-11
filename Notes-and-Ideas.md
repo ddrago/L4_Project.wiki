@@ -66,6 +66,13 @@ Product itself almost completed. Spoken with Steve about the possible question(s
 ### 11/02/22
 I can't really find any paper on the actual optimal layout of a head-tracking-based (let alone audio-only) UI. Which I guess that is a literature gap! But considering that I am barely finding anything even considering the layout of such a UI, I feel like my research would be ex-novo.
 
+* About the amount of information to put in the 40-page dissertation: can do many experimental rounds. Also so many potential IV
+* About the lack of recent literature: That is definitely something to mention in the literature review/background! Also might be good to try to explain this lack of literature. 
+* **Start doing:** 
+    * Put some logging software in the prototype! For example, when an experiment starts, log in a text file the total time of task completion, the timestamps of button presses, etc. Investigate on the portability of this experiment. 
+    * Ask Mark about how he conducted his experiment in "the Changing Soundscape". Can we not have the project run wireless? If not, is it not possible to run the unity project on a phone? If not, is a laptop in a rucksack the best option? 
+
+
 
 # Ideas
 * What if, in order to give user some sort of feedback while selecting a menu item, a set of notes are played, each signifying one of the buttons, so that the user understands the position of the (head-tracking) cursor. This might mean that it could be best to position the menu items in a line rather that in a four-way partitioned layout. Since the notes (maybe from higher to lower) might more instinctively link to the respective menu item. 
