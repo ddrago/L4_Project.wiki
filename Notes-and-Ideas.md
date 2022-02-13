@@ -72,6 +72,8 @@ I can't really find any paper on the actual optimal layout of a head-tracking-ba
     * Put some logging software in the prototype! For example, when an experiment starts, log in a text file the total time of task completion, the timestamps of button presses, etc. Investigate on the portability of this experiment. 
     * Ask Mark about how he conducted his experiment in "the Changing Soundscape". Can we not have the project run wireless? If not, is it not possible to run the unity project on a phone? If not, is a laptop in a rucksack the best option? 
 
+For the experiment: we discussed with Steve that after the experiment the users would fill a SUS and a NASA LTX questionnaires, plus a semi-structured interview. 
+
 
 
 # Ideas
