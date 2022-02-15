@@ -64,6 +64,7 @@ the project will give you experience of audio interface design, augmented realit
 * [DONE] Get logs to a txt file.
     * [maybe?] Make program store logs into a csv file automatically.
 * Try to get a hierarchical menu
+* Try to allow recalibration
  
 
 ### For Experiment
