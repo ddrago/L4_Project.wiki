@@ -62,7 +62,7 @@ the project will give you experience of audio interface design, augmented realit
 * [DONE] Link appropriate sound to item selection (button press).
 * [DONE] Link appropriate sound to item hovering. 
 * [DONE] Get logs to a txt file.
-    * [maybe?] Make program store logs into a csv file automatically.
+    * [DONE] Make program store logs into a csv file automatically.
 * Try to get a hierarchical menu
 * Make different scenes, each with a menu layout/whatever IV
 * Try to allow recalibration
