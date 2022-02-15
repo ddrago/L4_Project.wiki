@@ -61,7 +61,7 @@ Synthesys of the problems I have with using Unity for the Bose_frames_sdk. The m
 ### 04/02/22
 Product itself almost completed. Spoken with Steve about the possible question(s) to tackle with the experiment. Depending on the nature of the experiment the product will be different too. In particular, the various options are about the layout of the menu. Depending on what the menu might be for, I might have to create:
 * a product that simulates a hierarchical menu, where users would have to go through multiple "levels" to get to a particular item. In this case, a possible question would be about how can the users remember the function of each menu item? I.e. whether an audio TTS feedback might be viable, alongside the question of "what is the best layout?", "what is the best button size?". 
-* a product that simulates a music player, i.e. with just 5 or so buttons for play/pause, back, next. The questions here would actually be the same: i.e. "best state feedback?", "best layout?", "best item size?", "is it viable?". I do perceive a certain problem in terms of what task I would make the users do during the experiment. 
+* a product that simulates a music player, i.e. with just 3 or so buttons for play/pause, back, next. The questions here would actually be the same: i.e. "best state feedback?", "best layout?", "best item size?", "is it viable?". I do perceive a certain problem in terms of what task I would make the users do during the experiment. 
 
 ### 11/02/22
 I can't really find any paper on the actual optimal layout of a head-tracking-based (let alone audio-only) UI. Which I guess that is a literature gap! But considering that I am barely finding anything even considering the layout of such a UI, I feel like my research would be ex-novo.
@@ -75,8 +75,12 @@ I can't really find any paper on the actual optimal layout of a head-tracking-ba
 For the experiment: we discussed with Steve that after the experiment the users would fill a SUS and a NASA LTX questionnaires, plus a semi-structured interview. 
 
 ### 15/02/22
-* Got the logging to work but for now just as a text file. Do you reckon it would be easier in the long run to log directly as a csv file?
+* Got the logging to work but for now just as a text file. Do you reckon it would be easier in the long run to log directly as a csv file? Yes csv file is worth it
 * Haven't heard from Mark.  
+
+Be mindful of having too many IVs. Since you don't want your research to be too chaotic. The most important IVs should be Menu Layout and User position. Secondarily item number and size, finally, all the others. 
+
+
 
 # Ideas
 * What if, in order to give user some sort of feedback while selecting a menu item, a set of notes are played, each signifying one of the buttons, so that the user understands the position of the (head-tracking) cursor. This might mean that it could be best to position the menu items in a line rather that in a four-way partitioned layout. Since the notes (maybe from higher to lower) might more instinctively link to the respective menu item. 
