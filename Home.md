@@ -61,8 +61,10 @@ the project will give you experience of audio interface design, augmented realit
 * [DONE] Import Resonance.
 * [DONE] Link appropriate sound to item selection (button press).
 * [DONE] Link appropriate sound to item hovering. 
-* Get logs to a txt file
+* [DONE] Get logs to a txt file.
+    * [maybe?] Make program store logs into a csv file automatically.
 * Try to get a hierarchical menu
+ 
 
 ### For Experiment
 * Do study design
