@@ -43,7 +43,7 @@ the project will give you experience of audio interface design, augmented realit
 * read the papers given by Steve.
 
 ### General product: 
-* test resonance SDK.
+* [DONE] test resonance SDK.
 * test the 5.1Mix that the frames supposedly allow
 
 ### For Head-tracking UI (HTI):
@@ -61,10 +61,14 @@ the project will give you experience of audio interface design, augmented realit
 * [DONE] Import Resonance.
 * [DONE] Link appropriate sound to item selection (button press).
 * [DONE] Link appropriate sound to item hovering. 
+* Get logs to a txt file
+* Try to get a hierarchical menu
 
-### For Conversational User Interface (CI):
-* get rasa X to work. If that fails ask Steve for funding for Google's assistant or Alexa. 
+### For Experiment
+* Do study design
+* Do the ethics stuff
 
-### For Gesture-based UI (GBI):
-* make a novel gesture and test reliability.
+### For dissertation
+* Start looking at the template
+
 
