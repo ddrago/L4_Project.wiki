@@ -74,7 +74,9 @@ I can't really find any paper on the actual optimal layout of a head-tracking-ba
 
 For the experiment: we discussed with Steve that after the experiment the users would fill a SUS and a NASA LTX questionnaires, plus a semi-structured interview. 
 
-
+### 15/02/22
+* Got the logging to work but for now just as a text file. Do you reckon it would be easier in the long run to log directly as a csv file?
+* Haven't heard from Mark.  
 
 # Ideas
 * What if, in order to give user some sort of feedback while selecting a menu item, a set of notes are played, each signifying one of the buttons, so that the user understands the position of the (head-tracking) cursor. This might mean that it could be best to position the menu items in a line rather that in a four-way partitioned layout. Since the notes (maybe from higher to lower) might more instinctively link to the respective menu item. 
