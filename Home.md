@@ -67,6 +67,8 @@ the project will give you experience of audio interface design, augmented realit
 * Make different scenes, each with a menu layout/whatever IV
 * Try to allow recalibration
 * May need a feedback sound for when the user tries to press an item while not gazing at an item (tho maybe, usability-wise, it would be good not to even have that option)
+* Try to get bluetooth to work rather than the wire. 
+* Try to get the project onto a phone and see if that works
  
 
 ### For Experiment
