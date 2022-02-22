@@ -85,6 +85,10 @@ Managed to build and run the project on android and to get bluetooth to work. Ho
 Also, have to figure out how logging works on an android device. 
 Finally, the damn frames don't work! 
 
+Steve's comments: better to make users do a lot of tasks, than just a few. He mentioned 50. That also means that I have to expand my menu into having a bit more of a depth in its structure, otherwise I won't be able to have much tasks to give the participants. 
+He also made me understand I am really fucking late, so I should get an experiment going even next week hopefully. 
+
+
 
 # Ideas
 * What if, in order to give user some sort of feedback while selecting a menu item, a set of notes are played, each signifying one of the buttons, so that the user understands the position of the (head-tracking) cursor. This might mean that it could be best to position the menu items in a line rather that in a four-way partitioned layout. Since the notes (maybe from higher to lower) might more instinctively link to the respective menu item. 
