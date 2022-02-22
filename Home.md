@@ -70,6 +70,9 @@ the project will give you experience of audio interface design, augmented realit
 * [DONE] Try to get the project onto a phone
     * [DONE] Get audio/scripts to work properly there
     * Get logging to work there
+        * [DONE] Install ADB and get print logs working
+        * Get adb root to work in order to have the priviliges to navigate the file system
+        * Retrieve files
  
 
 ### For Experiment
