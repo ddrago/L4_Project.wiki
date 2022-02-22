@@ -83,7 +83,7 @@ Be mindful of having too many IVs. Since you don't want your research to be too 
 ### 16/02/22
 Managed to build and run the project on android and to get bluetooth to work. However, audio that should be played from the scripts never actually starts. Will try to figure out if scripts work at all.  
 Also, have to figure out how logging works on an android device. 
-
+Finally, the damn frames don't work! 
 
 
 # Ideas
