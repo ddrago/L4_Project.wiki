@@ -88,6 +88,9 @@ Finally, the damn frames don't work!
 Steve's comments: better to make users do a lot of tasks, than just a few. He mentioned 50. That also means that I have to expand my menu into having a bit more of a depth in its structure, otherwise I won't be able to have much tasks to give the participants. 
 He also made me understand I am really fucking late, so I should get an experiment going even next week hopefully. 
 
+Afternoon: identified the problem: the scripts did not run because there was an error with the "Selector.cs" script where it could not find a file path. Evidently, if one error comes up, the script stops working. Will now look into how I can log the user interactions on the phone. 
+Furthermore, the latency seems not indifferent, and might cause a problem for the experiment. 
+
 
 
 # Ideas
