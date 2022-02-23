@@ -71,8 +71,8 @@ the project will give you experience of audio interface design, augmented realit
     * [DONE] Get audio/scripts to work properly there
     * Get logging to work there
         * [DONE] Install ADB and get print logs working
-        * Get 'adb root' to work in order to have the priviliges to navigate the file system using 'adb shell'
-        * Retrieve files
+        * [DONE] Get access to Pixel 4 files system 
+        * Log proper csv files
  
 
 ### For Experiment
