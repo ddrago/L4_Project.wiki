@@ -91,6 +91,9 @@ He also made me understand I am really fucking late, so I should get an experime
 Afternoon: identified the problem: the scripts did not run because there was an error with the "Selector.cs" script where it could not find a file path. Evidently, if one error comes up, the script stops working. Will now look into how I can log the user interactions on the phone. 
 Furthermore, the latency seems not indifferent, and might cause a problem for the experiment. 
 
+### 23/02/22
+In order to be able to access to files from ADB shell, I need to do a whole bunch of stuff. Ideally I would need to do ADB root in order to give access, but ADB root can't work on Pixel 4 if I don't have [Magisk](https://www.youtube.com/watch?v=ASxIafQQoeM). In order to download Magisk, however, I need to boot into a custom recovery, I'm picking [OrangeFox Recovery](https://www.youtube.com/watch?v=ZJihImpcjFM) as the video suggested. 
+
 
 
 # Ideas
