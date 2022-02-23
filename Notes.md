@@ -88,8 +88,12 @@ Finally, the damn frames don't work!
 Steve's comments: better to make users do a lot of tasks, than just a few. He mentioned 50. That also means that I have to expand my menu into having a bit more of a depth in its structure, otherwise I won't be able to have much tasks to give the participants. 
 He also made me understand I am really fucking late, so I should get an experiment going even next week hopefully. 
 
-Afternoon: identified the problem: the scripts did not run because there was an error with the "Selector.cs" script where it could not find a file path. Evidently, if one error comes up, the script stops working. Will now look into how I can log the user interactions on the phone. 
-Furthermore, the latency seems not indifferent, and might cause a problem for the experiment. 
+Afternoon: identified the problem: the scripts did not run because there was an error with the "Selector.cs" script where it could not find a file path. Evidently, if one error comes up, the script stops working. Now that that is fixed, will look into how I can log the user interactions on the phone. 
+Furthermore, the latency seems not indifferent, and might cause a problem for the experiment.
+
+Managed to log text and create a txt file onto the phone, but can't seem to access that file.  
 
 ### 23/02/22
 In order to be able to access to files from ADB shell, I need to do a whole bunch of stuff. Ideally I would need to do ADB root in order to give access, but ADB root can't work on Pixel 4 if I don't have [Magisk](https://www.youtube.com/watch?v=ASxIafQQoeM). In order to download Magisk, however, I need to boot into a custom recovery. The one ([OrangeFox Recovery](https://www.youtube.com/watch?v=ZJihImpcjFM)) the video suggested does not support Pixel 4, we are are going to install [TWRP](https://www.youtube.com/watch?v=BOfv0F12gSI) instead. 
+
+Afternoon: managed to access the files of the Pixed 4 without having to do all that shit. I just had to go to 'settings > connected devices > USB > Use USB for' and select 'File transfer/Android Auto'
