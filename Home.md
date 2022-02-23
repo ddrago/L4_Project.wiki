@@ -72,7 +72,7 @@ the project will give you experience of audio interface design, augmented realit
     * Get logging to work there
         * [DONE] Install ADB and get print logs working
         * [DONE] Get access to Pixel 4 files system 
-        * Log proper csv files
+        * [DONE] Log proper csv files
  
 
 ### For Experiment
