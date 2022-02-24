@@ -64,6 +64,7 @@ the project will give you experience of audio interface design, augmented realit
 * [DONE] Get logs to a txt file.
     * [DONE] Make program store logs into a csv file automatically.
 * Try to get a hierarchical menu
+* Try to make menu size and menu items positioning dependent to number of menu items
 * Make different scenes, each with a menu layout/whatever IV
 * Try to allow recalibration
 * May need a feedback sound for when the user tries to press an item while not gazing at an item (tho maybe, usability-wise, it would be good not to even have that option) 
