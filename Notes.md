@@ -102,3 +102,6 @@ Afternoon: managed to access the files of the Pixed 4 without having to do all t
 Experimented with menu item size and also made going from a menu item to the other (without void space inbetween) a valid selection change. 
 Now I need to be able to make the menu item position and size (and maybe menu layout?) dependent on menu item number. 
 **I need to ask Steve if it is fine just having a number of button on the screen and having participants select the right number each time, without having to present a different menu structure (so that the experiment is more generalizable?)**
+
+### 25/02/22
+An interesting aspect to evaluate about the menu is how many menu-items should one display at a time vs their size. what is the optimal amount of menu items? What percentage of the screen does one item take up?
