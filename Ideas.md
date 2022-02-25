@@ -13,7 +13,5 @@
 * [11/02/22] A possible audio feedback would rely on types of audios that are indicative of the content (see earcon research by brewster and a ton of other papers). E.g. hovering a "next track" button would play a 'low-to-high' tune. 
 
 * [25/02/22] For the experiment, I thought of building a menu composed of a k number of menu-items. Each menu item would be 'selectable' (i.e. a user could 'hover' over it with their gaze, where there would be audio feedback about the item) and pressable. In particular, each menu item would be a name (e.g. various numbers? letters? personal names? fruits? cities? shapes?) and an audio instruction would go through a list of these in a random order for a number of times. The user would press whatever the audio instructions might have randomly told them to press. 
-
-E.g.: We have a list of fruits: [Apple, Orange, Lemon, Banana, Cherry]. In one case of the experiment a user should press one of 5 items. So, in this case, the audio first tells the participant to press 'Banana'. The user obliges (whether they succeed or fail) and the audio tells another random item in the list. This for, let's say, ~20 times (or more or less, I am not sure about participants being worn out after a while). I would record in the logs the order given, the item pressed, the time taken, and all the selections.
-
-Would an experiment like this be good? 
+E.g.: _We have a list of fruits: [Apple, Orange, Lemon, Banana, Cherry]. In one case of the experiment a user should press one of 5 items. So, in this case, the audio first tells the participant to press 'Banana'. The user obliges (whether they succeed or fail) and the audio tells another random item in the list. This for, let's say, ~20 times (or more or less, I am not sure about participants being worn out after a while). I would record in the logs the order given, the item pressed, the time taken, and all the selections._
+**Would an experiment like this be good? **
