@@ -96,7 +96,7 @@ Managed to log text and create a txt file onto the phone, but can't seem to acce
 ### 23/02/22
 In order to be able to access to files from ADB shell, I need to do a whole bunch of stuff. Ideally I would need to do ADB root in order to give access, but ADB root can't work on Pixel 4 if I don't have [Magisk](https://www.youtube.com/watch?v=ASxIafQQoeM). In order to download Magisk, however, I need to boot into a custom recovery. The one ([OrangeFox Recovery](https://www.youtube.com/watch?v=ZJihImpcjFM)) the video suggested does not support Pixel 4, we are are going to install [TWRP](https://www.youtube.com/watch?v=BOfv0F12gSI) instead. 
 
-Afternoon: managed to access the files of the Pixed 4 without having to do all that shit. I just had to go to 'settings > connected devices > USB > Use USB for' and select 'File transfer/Android Auto'
+Afternoon: managed to access the files of the Pixed 4 without having to do all that shit. I just had to go to 'settings > connected devices > USB > Use USB for' and select 'File transfer/Android Auto'.
 
 ### 24/02/22
 Experimented with menu item size and also made going from a menu item to the other (without void space inbetween) a valid selection change. 
@@ -104,4 +104,4 @@ Now I need to be able to make the menu item position and size (and maybe menu la
 **I need to ask Steve if it is fine just having a number of button on the screen and having participants select the right number each time, without having to present a different menu structure (so that the experiment is more generalizable?)**
 
 ### 25/02/22
-An interesting aspect to evaluate about the menu is how many menu-items should one display at a time vs their size. what is the optimal amount of menu items? What percentage of the screen does one item take up?
+An interesting aspect to evaluate about the menu is how many menu-items should one display at a time vs their size. what is the optimal amount of menu items? What percentage of the screen does one item take up? Similar to [this](https://www.tandfonline.com/doi/abs/10.1080/08874417.2018.1425644) paper about menus in 
