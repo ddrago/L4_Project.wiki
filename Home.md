@@ -72,7 +72,9 @@ the project will give you experience of audio interface design, augmented realit
 * Try to get a hierarchical menu
 * Try to make menu size and menu items positioning dependent to number of menu items
 * Make different scenes, each with a menu layout/whatever IV
-* Try to allow recalibration - IMPORTANT
+* Constant and voluntary recalibration
+    * [DONE] Set up a recalibration toggle that re-centers the RotationMatcher's direction to the current one.
+    * Set up constant recalibration
  
 
 ### For Experiment
