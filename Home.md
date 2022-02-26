@@ -71,6 +71,7 @@ the project will give you experience of audio interface design, augmented realit
         * [DONE] Log proper csv files
 * Try to get a hierarchical menu
 * Try to make menu size and menu items positioning dependent to number of menu items
+    * Spawn a number of items on the scene at Awake() - IMPORTANT
 * Make different scenes, each with a menu layout/whatever IV
 * Constant and voluntary recalibration
     * [DONE] Set up a recalibration toggle that re-centers the RotationMatcher's direction to the current one.
