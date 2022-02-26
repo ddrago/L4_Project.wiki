@@ -105,3 +105,9 @@ Now I need to be able to make the menu item position and size (and maybe menu la
 
 ### 25/02/22
 An interesting aspect to evaluate about the menu is how many menu-items should one display at a time vs their size. what is the optimal amount of menu items? What percentage of the screen does one item take up? Similar to [this](https://www.tandfonline.com/doi/abs/10.1080/08874417.2018.1425644) paper about menus in 
+
+### 26/02/22
+Managed to get recalibration to work. It works in the same way as in the basic demo, where there is a toggle button that essentially re-centers the rotation matcher to whatever direction it is currently facing.
+Next step would be to be able to make it consider the phone's direction it's default center, but I foresee that might be difficult to actually do.
+I'll do some early pilot tests and try to see if just doing the experiment in a straight line might work.
+Before I do this test I need to modify the sounds in order to give each menu item its own sound.
