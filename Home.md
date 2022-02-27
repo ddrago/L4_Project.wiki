@@ -73,7 +73,9 @@ the project will give you experience of audio interface design, augmented realit
 * Try to make menu size and menu items positioning dependent to number of menu items
     * Spawn a number of items on the scene at Awake() - IMPORTANT - [Video tutorial](https://www.youtube.com/watch?v=gsU7mZv3TtI)
         * [DONE] Figure out the math for the position
-        * Figure out the math for the size
+        * [DONE] Figure out the math for the size
+        * Instantiate the spawned menu items with all the needed info attached to them: name[!], etc? 
+        * Make the cursor work T_T
 * Make different scenes, each with a menu layout/whatever IV
 * Constant and voluntary recalibration
     * [DONE] Set up a recalibration toggle that re-centers the RotationMatcher's direction to the current one.
