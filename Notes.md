@@ -111,3 +111,7 @@ Managed to get recalibration to work. It works in the same way as in the basic d
 Next step would be to be able to make it consider the phone's direction it's default center, but I foresee that might be difficult to actually do.
 I'll do some early pilot tests and try to see if just doing the experiment in a straight line might work.
 Before I do this test I need to modify the sounds in order to give each menu item its own sound.
+Created a spawner that, depending on the input quantity integer, spawns a certain number of menu items.
+
+### 27/02/22
+Now the spawner instantiates the various objects with the right sizes and spreading them evenly over a radius. However, now the cursor does not work so much anymore. Will have to figure out why. 
