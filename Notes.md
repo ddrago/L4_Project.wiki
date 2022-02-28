@@ -130,3 +130,4 @@ Next step is create the voice commands.
 **ASK STEVE:**
 * Nod input gesture in order to select menu items is good for horizontal and pie but of course kind of bad for vertical menu layout. However, double tap on this pair of Bose Frames is kind of unreliable, really. Better to nod or double tap? - will check with a functioning pair of frames tho
 * info on the email
+* if what I ask on the email is fine, I am not sure about one thing. As the study would be about 4 menu items, I would have 4 noises (news, sport, music, podcasts). Would each turn 'news' be applied to the first item, 'sport' to the second one and so on? Or should I randomize which noise goes on which menu item?
