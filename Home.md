@@ -74,11 +74,12 @@ the project will give you experience of audio interface design, augmented realit
     * [DONE] Spawn a number of items on the scene at Awake() - IMPORTANT - [Video tutorial](https://www.youtube.com/watch?v=gsU7mZv3TtI)
         * [DONE] Figure out the math for the position
         * [DONE] Figure out the math for the size
-* Get different menu layouts (horizontal, vertical, pie, etc). 
+* [IMPORTANT] Get different menu layouts (horizontal, vertical, pie, etc). 
 * [NAH] Make different scenes, each with a menu layout/whatever IV
 * Constant and voluntary recalibration
     * [DONE] Set up a recalibration toggle that re-centers the RotationMatcher's direction to the current one.
-    * Set up constant recalibration
+    * [PROBABLY DIFFICULT - BUT MAYBE?] Set up constant recalibration
+* [IMPORTANT] Program a voice that, after an item has been pressed, tells the user what item to press next
  
 
 ### For Experiment
