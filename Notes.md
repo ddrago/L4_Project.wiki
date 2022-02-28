@@ -80,7 +80,7 @@ For the experiment: we discussed with Steve that after the experiment the users 
 
 Be mindful of having too many IVs. Since you don't want your research to be too chaotic. The most important IVs should be Menu Layout and User position. Secondarily item number and size, finally, all the others. 
 
-### 16/02/22
+### 16/02/22 - MEETING
 Managed to build and run the project on android and to get bluetooth to work. However, audio that should be played from the scripts never actually starts. Will try to figure out if scripts work at all. UPDATE: seems like scripts in general don't work! Don't know how to further narrow down the bug though. 
 Also, have to figure out how logging works on an android device. 
 Finally, the damn frames don't work! 
@@ -114,8 +114,19 @@ Before I do this test I need to modify the sounds in order to give each menu ite
 Created a spawner that, depending on the input quantity integer, spawns a certain number of menu items.
 
 ### 27/02/22
-Now the spawner instantiates the various objects with the right sizes and spreading them evenly over a radius. However, now the cursor does not work so much anymore. Will have to figure out why. Turns out it was just a matter of name, since certain sounds would only play if the object selected or pressed had a certain name. Now such a situation is generalised and the objects also now spawn with names that make more sense, such as 'Item1', etc.
+Now the spawner instantiates the various objects (in a horizontal layout) with the right sizes and spreading them evenly over a radius. However, now the cursor does not work so much anymore. Will have to figure out why. Turns out it was just a matter of name, since certain sounds would only play if the object selected or pressed had a certain name. Now such a situation is generalized and the objects also now spawn with names that make more sense, such as 'Item1', etc.
 
-Next goal is to create a sound file library for the items that we create and possibly to create the 'voice' as I mentioned in the email to steve. Hwoever, first, I should read his paper about the audio-menu spread on a circle around the user.
+Next goal is to create a sound file library for the items that we create and possibly to create the 'voice' as I mentioned in the email to steve. However, first, I should read his paper about the audio-menu spread on a circle around the user.
 
-Also, just realised that if a menu's layout is horizontal or pie, a nod is a good input method, but if we also use a vertical menu layout, surely a double tap or a head shake would be the only usable options. Maybe a good idea would be to change the input method from nod to double tap?
+Also, just realized that if a menu's layout is horizontal or pie, a nod is a good input method, but if we also use a vertical menu layout, surely a double tap or a head shake would be the only usable options. Maybe a good idea would be to change the input method from nod to double tap?
+
+### 28/02/22
+Steve's paper about the audio-menu spread on a circle around the user unfortunately does not use a fixed amount of item-selection, but uses a method called 'up-down', which is complicated and varies the amount of tasks each participant has to do. 
+
+Created a enum menu-layout-shape variable for the spawner. Now depending on this variable (modifiable on the unity inspector) the menu is horizontal, vertical or pie. 
+Next step is create the voice commands.
+
+### 29/02/22 - MEETING
+**ASK STEVE:**
+* Nod input gesture in order to select menu items is good for horizontal and pie but of course kind of bad for vertical menu layout. However, double tap on this pair of Bose Frames is kind of unreliable, really. Better to nod or double tap? - will check with a functioning pair of frames tho
+* info on the email
