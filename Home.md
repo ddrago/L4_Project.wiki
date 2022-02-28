@@ -69,17 +69,17 @@ the project will give you experience of audio interface design, augmented realit
         * [DONE] Install ADB and get print logs working
         * [DONE] Get access to Pixel 4 files system 
         * [DONE] Log proper csv files
-* [MAYBE?] Try to get a hierarchical menu
+* Try to get a hierarchical menu - MAYBE?
 * [DONE] Try to make menu size and menu items positioning dependent to number of menu items
     * [DONE] Spawn a number of items on the scene at Awake() - IMPORTANT - [Video tutorial](https://www.youtube.com/watch?v=gsU7mZv3TtI)
         * [DONE] Figure out the math for the position
         * [DONE] Figure out the math for the size
-* [IMPORTANT] Get different menu layouts (horizontal, vertical, pie, etc). 
+* [DONE] Get different menu layouts (horizontal, vertical, pie, etc).  - IMPORTANT
 * [NAH] Make different scenes, each with a menu layout/whatever IV
 * Constant and voluntary recalibration
     * [DONE] Set up a recalibration toggle that re-centers the RotationMatcher's direction to the current one.
-    * [PROBABLY DIFFICULT - BUT MAYBE?] Set up constant recalibration
-* [IMPORTANT] Program a voice that, after an item has been pressed, tells the user what item to press next
+    * Set up constant recalibration - PROBABLY DIFFICULT - BUT MAYBE?
+* Program a voice that, after an item has been pressed, tells the user what item to press next - IMPORTANT
  
 
 ### For Experiment
