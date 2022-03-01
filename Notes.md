@@ -126,8 +126,8 @@ Steve's paper about the audio-menu spread on a circle around the user unfortunat
 Created a enum menu-layout-shape variable for the spawner. Now depending on this variable (modifiable on the unity inspector) the menu is horizontal, vertical or pie. 
 Next step is create the voice commands.
 
-### 29/02/22 - MEETING
+### 1/03/22 - MEETING
 **ASK STEVE:**
-* Nod input gesture in order to select menu items is good for horizontal and pie but of course kind of bad for vertical menu layout. However, double tap on this pair of Bose Frames is kind of unreliable, really. Better to nod or double tap? - will check with a functioning pair of frames tho
-* info on the email
-* if what I ask on the email is fine, I am not sure about one thing. As the study would be about 4 menu items, I would have 4 noises (news, sport, music, podcasts). Would each turn 'news' be applied to the first item, 'sport' to the second one and so on? Or should I randomize which noise goes on which menu item?
+* Nod input gesture in order to select menu items is good for horizontal and pie but of course kind of bad for vertical menu layout. However, double tap on this pair of Bose Frames is kind of unreliable, really. Better to nod or double tap? - will check with a functioning pair of frames tho --> **He says it is ok if the nod gesture isn't perfect, as it is definitely part of the experiment to verify the viability of such a gesture. As long as I mention this stuff on the diss it's fine.**
+* info on the email --> **It is fine how I described it on the email. He likes the idea of the audio instructions built in the code. He recommends at least 8 tasks per condition (so 8 times 9 for me, if the conditions I want don't change). Furthermore, he does recommend each menu item to be selected, so a completely random task request would not be good, as the random instructor could just tell the participant to select 'news' 8 times in a row. Instead, we should have all items have to be selected twice, but in a random order.**
+* if what I ask on the email is fine, I am not sure about one thing. As the study would be about 4 menu items, I would have 4 noises (news, sport, music, podcasts). Would each turn 'news' be applied to the first item, 'sport' to the second one and so on? Or should I randomize which noise goes on which menu item? --> **He did not give any feedback on whether the sounds should be randomly assigned to the menu items.**
