@@ -84,7 +84,7 @@ the project will give you experience of audio interface design, augmented realit
 ### For dissertation
 * Start looking at the template
 
-~~### For Head-tracking UI (HTI):
+### [NAH] For Head-tracking UI (HTI):
 * [DONE] make selectable menu items based on pseudo-cursor position. 
 * test/develop orientation-recalibration of the frames
     * If that works try setting up an app/html page on the phone that uses the phone's directional data to recalibrate the frames
