@@ -73,7 +73,7 @@ the project will give you experience of audio interface design, augmented realit
 * Constant and voluntary recalibration
     * [DONE] Set up a recalibration toggle that re-centers the RotationMatcher's direction to the current one.
     * Set up constant recalibration - PROBABLY DIFFICULT - BUT MAYBE?
-* Program a voice that, after an item has been pressed, tells the user what item to press next - IMPORTANT
+* [DONE] Program a voice that, after an item has been pressed, tells the user what item to press next - IMPORTANT
  
 
 ### For Experiment
