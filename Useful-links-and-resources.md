@@ -26,3 +26,6 @@
 ### ---
 www.icad.org
 audiomostly
+
+### Ethics
+[University site](https://www.gla.ac.uk/schools/computing/informationforstudents/#ethicsprocedures)
