@@ -136,3 +136,5 @@ Next step is create the voice commands.
 Finished creating the voice commands. These are done by means of a Coach object. This object contains the instructions to give to the user at each stage, and randomly permutes them. The command is given after a user presses a menu item, and the coach gives, in order, the permutated instructions, for a total of 8 instructions. After that it lays dormant. 
 
 What I also need to do is to print these permutated instructions onto a file. Furthermore, I should identify the start and finish of the experiment on the logs. The experiment starts when the user first presses any button. The experiment ends when the participant has completed all the instructions. 
+
+I noticed, while testing the product, that if the user hovers onto a menu item just after pressing something, the "Now Press: <item>" might be difficult to hear right. It is possible to understand if something like this happens, as you just need to verify what you just hovered onto and of course the right instruction will be the other noise you heard, but it still could be a confounding factor.
