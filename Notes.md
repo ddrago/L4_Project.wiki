@@ -135,4 +135,4 @@ Next step is create the voice commands.
 ### 6/3/22
 Finished creating the voice commands. These are done by means of a Coach object. This object contains the instructions to give to the user at each stage, and randomly permutes them. The command is given after a user presses a menu item, and the coach gives, in order, the permutated instructions, for a total of 8 instructions. After that it lays dormant. 
 
-What I need to do to essentially finish the product (I think) is to print these permutated instructions onto a file.
+What I also need to do is to print these permutated instructions onto a file. Furthermore, I should identify the start and finish of the experiment on the logs. The experiment starts when the user first presses any button. The experiment ends when the participant has completed all the instructions. 
