@@ -63,7 +63,8 @@ the project will give you experience of audio interface design, augmented realit
         * [DONE] Install ADB and get print logs working
         * [DONE] Get access to Pixel 4 files system 
         * [DONE] Log proper csv files
-* Try to get a hierarchical menu - MAYBE?
+        * Log name of the layout being used in the title of the file
+* [NAH] Try to get a hierarchical menu - MAYBE?
 * [DONE] Try to make menu size and menu items positioning dependent to number of menu items
     * [DONE] Spawn a number of items on the scene at Awake() - IMPORTANT - [Video tutorial](https://www.youtube.com/watch?v=gsU7mZv3TtI)
         * [DONE] Figure out the math for the position
@@ -72,10 +73,13 @@ the project will give you experience of audio interface design, augmented realit
 * [NAH] Make different scenes, each with a menu layout/whatever IV
 * Constant and voluntary recalibration
     * [DONE] Set up a recalibration toggle that re-centers the RotationMatcher's direction to the current one.
-    * Set up constant recalibration - PROBABLY DIFFICULT - BUT MAYBE?
+    * Set up constant recalibration - PROBABLY DIFFICULT - BUT MAYBE? (Could achieve by routinely toggling recalibration)
 * [DONE] Program a voice that, after an item has been pressed, tells the user what item to press next - IMPORTANT
     * [DONE] Write the permutated instructions onto a file, so that I know each time what instructions were given to the participant.
 * [DONE] Identify the start and finish of the experiment on the logs. 
+* Add 'start/end of experiment' feedback sounds
+* Create an empty area in the middle of pie layout.
+* Allow to change layout directly on the app.
  
 
 ### For Experiment
