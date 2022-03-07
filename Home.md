@@ -77,7 +77,7 @@ the project will give you experience of audio interface design, augmented realit
 * [DONE] Program a voice that, after an item has been pressed, tells the user what item to press next - IMPORTANT
     * [DONE] Write the permutated instructions onto a file, so that I know each time what instructions were given to the participant.
 * [DONE] Identify the start and finish of the experiment on the logs. 
-* Add 'start/end of experiment' feedback sounds
+* [DONE] Add 'start/end of experiment' feedback sounds
 * [DONE] Create an empty area in the middle of layouts.
 * Allow to change layout directly on the app.
  
