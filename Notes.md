@@ -157,3 +157,5 @@ It was nice that kelvin was so straight, wide and devoid of cars/people.
 So, in summary: 
 * Kelvinway best in terms of length, width, straightness. And best of all outdoors routes in terms of background noise and amount of obstacles. CON: no close indoor place to access the computer, in case. 
 * Inside lilibank gardens building was best in terms of low background noise and absolute lack of people (though we may have just been lucky).
+
+Modifying the product, I now created a feedback-free-zone in center of the user's point of view. I find it necessary to adjust the horizontal and vertical layouts as well by reducing the radius from 40 to 20(?). For the vertical menu layout I find it useful to have a y_offset too, as otherwise I have to look way too up to find the first item.
