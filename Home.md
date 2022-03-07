@@ -78,7 +78,7 @@ the project will give you experience of audio interface design, augmented realit
     * [DONE] Write the permutated instructions onto a file, so that I know each time what instructions were given to the participant.
 * [DONE] Identify the start and finish of the experiment on the logs. 
 * Add 'start/end of experiment' feedback sounds
-* Create an empty area in the middle of pie layout.
+* [DONE] Create an empty area in the middle of layouts.
 * Allow to change layout directly on the app.
  
 
