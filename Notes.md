@@ -161,3 +161,15 @@ So, in summary:
 Modifying the product, I now created a feedback-free-zone in center of the user's point of view. I find it necessary to adjust the horizontal and vertical layouts as well by reducing the radius from 40 to 15. For the vertical menu layout I find it useful to have a y_offset too, as otherwise I have to look way too up to find the first item.
 
 Have now added audio feedback for when the experiment has started and ended.
+
+### 8/3/22 - MEETING
+**With Steve**: The no-feedback zone is professionally called a deadZone. The ethics should be fine, but I do need to email Mathhew Chalmers about it to be sure. 
+For the walking speed: it would be a very standard procedure to measure that. In order to calculate it I can do the following: 
+* Before the experiments, measure the normal walking speed. Ideally just tape a start and an end on the road and then measure that distance with a distancetometre. Make the participants walk that distance while I time them. 
+* During the experiments, We can use the logging times as the time spent walking, and I can ask the participants to stop walking as soon as the experiment tells them to. 
+* I would then be able to measure that distance by placing a brick or something in the spot they stopped and measuring that distance with the distancetomotre. 
+
+### 9/3/22 - MINI MEETING
+I have finished implementing the change of menu layout on the software. And respectively updated how the code logs everything. After I get the ok from Steve and Matthew I can start the experiments. 
+
+**With Steve**: 
