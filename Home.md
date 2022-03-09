@@ -73,13 +73,13 @@ the project will give you experience of audio interface design, augmented realit
 * [NAH] Make different scenes, each with a menu layout/whatever IV
 * Constant and voluntary recalibration
     * [DONE] Set up a recalibration toggle that re-centers the RotationMatcher's direction to the current one.
-    * Set up constant recalibration - PROBABLY DIFFICULT - BUT MAYBE? (Could achieve by routinely toggling recalibration)
+    * [NAH] Set up constant recalibration - PROBABLY DIFFICULT - BUT MAYBE? (Could achieve by routinely toggling recalibration)
 * [DONE] Program a voice that, after an item has been pressed, tells the user what item to press next - IMPORTANT
     * [DONE] Write the permutated instructions onto a file, so that I know each time what instructions were given to the participant.
 * [DONE] Identify the start and finish of the experiment on the logs. 
 * [DONE] Add 'start/end of experiment' feedback sounds
 * [DONE] Create an empty area in the middle of layouts.
-* Allow to change layout directly on the app.
+* [DONE] Allow to change layout directly on the app.
  
 
 ### For Experiment
