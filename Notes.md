@@ -172,4 +172,8 @@ For the walking speed: it would be a very standard procedure to measure that. In
 ### 9/3/22 - MINI MEETING
 I have finished implementing the change of menu layout on the software. And respectively updated how the code logs everything. After I get the ok from Steve and Matthew I can start the experiments. 
 
-**With Steve**: 
+Steve postponed the meeting. Unsure to when. 
+
+### 12/3/22 Starting to sketch the dissertation. Wrote the motivation and starting to write the aims first drafts. 
+
+**Question to ask Steve**: Should there be a description of Bose Frames? If so, should it in the introduction or in the Background? 
