@@ -84,11 +84,13 @@ the project will give you experience of audio interface design, augmented realit
 
 ### For Experiment
 * Do study design
-* Do the ethics stuff
-* Check Steve's paper about the planar circular audio-menu and see how he did made users select the objects in his experiment
+* [DONE] Do the ethics stuff
+* [DONE: not useful] Check Steve's paper about the planar circular audio-menu and see how he did made users select the objects in his experiment
 
 ### For dissertation
-* Start looking at the template
+* [DONE] Start looking at the template
+* [DONE] Sketch first chapter (intro)
+* Sketch second chapter (background)
 
 ### [NAH] For Head-tracking UI (HTI):
 * [DONE] make selectable menu items based on pseudo-cursor position. 
