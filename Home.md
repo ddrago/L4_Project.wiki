@@ -83,9 +83,13 @@ the project will give you experience of audio interface design, augmented realit
  
 
 ### For Experiment
-* Do study design
+* [DONE] Do study design
 * [DONE] Do the ethics stuff
 * [DONE: not useful] Check Steve's paper about the planar circular audio-menu and see how he did made users select the objects in his experiment
+* Do the questionnaires (SUS, NASA-TLX, Demographics)
+    * Write them down
+    * Put them on google forms
+
 
 ### For dissertation
 * [DONE] Start looking at the template
