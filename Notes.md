@@ -176,4 +176,6 @@ Steve postponed the meeting. Unsure to when.
 
 ### 12/3/22 Starting to sketch the dissertation. Wrote the motivation and starting to write the aims first drafts. 
 
-**Question to ask Steve**: Should there be a description of Bose Frames? If so, should it in the introduction or in the Background? 
+**Question to ask Steve**: 
+* Should there be a description of Bose Frames? If so, should it in the introduction or in the Background? 
+* For the dependent variables measured, maybe instead of accuracy I should also log the orientation of participant's head at presstime? I don't want to only end up with garbage data at the end of the study. 
