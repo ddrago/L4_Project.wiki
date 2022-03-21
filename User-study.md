@@ -1,6 +1,6 @@
 Hypothesis/research goals:
-* Best layout? Frontal Pie, Surrounding Pie, Horizontal line, Vertical line?
-* Best selection gesture? Double tap, Nod?
+* Best layout? Pie, Horizontal line, Vertical line? -> Participants will perform faster while using a Pie layout. 
+* Participants will perform significantly more slowly and less accurately for the walking condition than all other conditions. 
 * How usable is it? -> SUS
 * What is its perceived workload? -> NASA TLX, walking speed test
 	
