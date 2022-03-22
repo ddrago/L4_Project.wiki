@@ -80,8 +80,10 @@ the project will give you experience of audio interface design, augmented realit
 * [DONE] Add 'start/end of experiment' feedback sounds
 * [DONE] Create an empty area in the middle of layouts.
 * [DONE] Allow to change layout directly on the app.
-* Log directional data at each press/(selection?)!
-* [DONE] Log whether the selection was onto the correct item!
+* Improve logging:
+    * [DONE] Log directional data at each press/(selection?)!
+    * [DONE] Log whether the selection was onto the correct item!
+    * Fix log filenames bug
  
 
 ### For Experiment
