@@ -83,7 +83,9 @@ the project will give you experience of audio interface design, augmented realit
 * Improve logging:
     * [DONE] Log directional data at each press/(selection?)!
     * [DONE] Log whether the selection was onto the correct item!
-    * Fix log filenames bug
+    * [DONE] Fix log filenames bug 
+    * Test
+* Add feedback sounds for hovering outside any selectable item
  
 
 ### For Experiment
