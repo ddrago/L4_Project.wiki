@@ -81,7 +81,7 @@ the project will give you experience of audio interface design, augmented realit
 * [DONE] Create an empty area in the middle of layouts.
 * [DONE] Allow to change layout directly on the app.
 * Log directional data at each press/(selection?)!
-* Log whether the selection was onto the correct item!
+* [DONE] Log whether the selection was onto the correct item!
  
 
 ### For Experiment
