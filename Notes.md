@@ -175,9 +175,10 @@ I have finished implementing the change of menu layout on the software. And resp
 Steve postponed the meeting. Unsure to when. 
 
 ### 22/3/22 Starting to sketch the dissertation. Wrote the motivation and starting to write the aims first drafts. 
-
 **Question to ask Steve**: 
 * Should there be a description of Bose Frames? If so, should it in the introduction or in the Background or elsewhere? **Can go anywhere really, depends on what I need to plump up. Could go in either background or implementation sections**. 
 * For the dependent variables measured, maybe instead of accuracy I should also log the orientation of participant's head at presstime? I don't want to only end up with garbage data at the end of the study. **Steve suggested to either log the paths that the users take (i.e. the directional data at each update call, or, if the first option slows down the software too much, the directional data at selection. The path data would allow me to plot the paths the users take to brows and select. The selection directional data would allow me to create a cloud plot of selection**
 * **Overlap between instruction and audio-feedback should be mentioned at the start of the experiment to the participants, so that they know and such a confounding factor is avoided. Also do describe in detail all the feedback (especially the selection audio-feedback) since apparently Steve, like Kwe, didn't notice either**
-* 
+
+OUTSIDE OF MEETING
+Made a variable that holds the current instruction the participants needs to perform. Now I can log whether the user is hovering over is selecting the item that the coach has instructed the user to press.  
