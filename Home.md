@@ -85,7 +85,7 @@ the project will give you experience of audio interface design, augmented realit
     * [DONE] Log whether the selection was onto the correct item!
     * [DONE] Fix log filenames bug 
     * Test
-* Add feedback sounds for hovering outside any selectable item
+* [DONE] Add feedback sounds for hovering outside any selectable item
  
 
 ### For Experiment
