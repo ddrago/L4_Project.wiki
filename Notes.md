@@ -196,3 +196,5 @@ Last tutor meeting. Questions:
 Should I put variance or standard deviation?
 Is it alright to do ANOVA two factor with Repetition on just two columns?
 In the Data Analysis package for Excel, what is the p value for the standing and walking conditions? Is it Sample or Interaction?
+Should I look for/report significant differences between individual conditions on top of ANOVA which does levels? 
+How do I find uncertainty? If it's the thing on excel that I suspect, how do I display it in Tables?
