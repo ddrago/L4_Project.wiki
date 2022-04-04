@@ -189,3 +189,10 @@ Found a bug in the logging. The log files have some messed up names. Fixed it.
 
 ### 23/3/22
 Added extra feedback sounds to the non-interaction areas. Trying to figure out how to avoid the learning effect in my experiment: now studying counterbalancing. 
+
+### 05/04/22
+Last tutor meeting. Questions: 
+
+Should I put variance or standard deviation?
+Is it alright to do ANOVA two factor with Repetition on just two columns?
+In the Data Analysis package for Excel, what is the p value for the standing and walking conditions? Is it Sample or Interaction?
