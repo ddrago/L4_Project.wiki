@@ -193,8 +193,9 @@ Added extra feedback sounds to the non-interaction areas. Trying to figure out h
 ### 05/04/22
 Last tutor meeting. Questions: 
 
-Should I put variance or standard deviation?
-Is it alright to do ANOVA two factor with Repetition on just two columns?
-In the Data Analysis package for Excel, what is the p value for the standing and walking conditions? Is it Sample or Interaction?
-Should I look for/report significant differences between individual conditions on top of ANOVA which does levels? 
-How do I find uncertainty? If it's the thing on excel that I suspect, how do I display it in Tables?
+* Should I put variance or standard deviation? **SD!**
+* Is it alright to do ANOVA two factor with Repetition on just two columns? **Yes!**
+* In the Data Analysis package for Excel, what is the p-value for the standing and walking conditions? Is it Sample or Interaction? **Sample is the Walking/standing distinction, interaction is whether an interaction of the two is relevant. Let's say, for example, that Pie is best while walking but vertical is best while standing!**
+* Should I look for/report significant differences between individual conditions on top of ANOVA which does levels?  **No, since you can see that standing/walking was not significantly different, no need to get into the singular conditions**
+* How do I find uncertainty? If it's the thing on excel that I suspect, how do I display it in Tables? **Don't display it in the tables, actually just keep the tables if you have space to fill. Do display it on the histograms tho**
+* **EXTRA: should include graphs in the results instead of/in addition to those meagre tables! A bin plot is fine, but definitely add something! You can plot uncertainty either by means of standard error or by means of standard deviation, either is fine :D**
