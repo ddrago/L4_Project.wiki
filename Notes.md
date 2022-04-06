@@ -199,3 +199,9 @@ Last tutor meeting. Questions:
 * Should I look for/report significant differences between individual conditions on top of ANOVA which does levels?  **No, since you can see that standing/walking was not significantly different, no need to get into the singular conditions**
 * How do I find uncertainty? If it's the thing on excel that I suspect, how do I display it in Tables? **Don't display it in the tables, actually just keep the tables if you have space to fill. Do display it on the histograms tho**
 * **EXTRA: should include graphs in the results instead of/in addition to those meagre tables! A bin plot is fine, but definitely add something! You can plot uncertainty either by means of standard error or by means of standard deviation, either is fine :D**
+
+### 06/04/22
+Further questions: 
+
+Should I include the interviews files? If so, as mp3 or as transcriptions, or as coded transcriptions?
+ 
