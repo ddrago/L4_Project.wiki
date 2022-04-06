@@ -31,3 +31,6 @@ audiomostly
 
 ### Ethics
 [University site](https://www.gla.ac.uk/schools/computing/informationforstudents/#ethicsprocedures)
+
+### Qualitative research
+https://www.youtube.com/watch?v=lYzhgMZii3o
